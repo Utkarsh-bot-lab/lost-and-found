@@ -1,0 +1,16 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Local DB & uploads
+lostfound.db
+static/uploads/
+static/proofs/
+
+# OS junk
+.DS_Store
+EOF
